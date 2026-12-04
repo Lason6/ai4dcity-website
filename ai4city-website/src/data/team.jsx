@@ -33,9 +33,9 @@ export const TEAM_DATA = {
     { name: "Shuai Zhang", role: "Point cloud processing and foundation model", email: "szhang240@connect.hkust-gz.edu.cn", homepage: "http://shuaizhang-hkust.cn/", img: "/images/people/ShuaiZhang.png" },
     { name: "Jing Ou", role: "3D vision, 3D city localization and reconstruction", email: "jingou714@gmail.com", homepage: "", img: "/images/people/OuJing.png" },
     { name: "Liwei Zou", role: "Multimodal data mining, Disaster analysis, Urban resilience", email: "zou.liwei.levi@gmail.com", homepage: "", img: "/images/people/zouliwei.jpg" },
-    { name: "Dongli Wu", role: "Generative 3D Modeling", email: "annikeroseling@gmail.com", homepage: "", img: "/images/people/wudongli.jpg" },
+    { name: "Dongli Wu", role: "Generative 3D Modeling", email: "dwu022@coonect.hkust-gz.edu.cn", homepage: "https://annike-val.github.io/", img: "/images/people/WuDongli.jpg" },
     { name: "Hongye Hou", role: "3D Generation, 3D Point cloud completion, 3D Understanding;", email: "hhou201@connect.hkust-gz.edu.cn", homepage: "", img: "/images/people/houhongye.jpg" },
-    { name: "Tengxi Wang", role: "Computer Vision, Agentic Workflow, Multi-Modal Learning", email: "twang744@connect.hkust-gz.edu.cn", homepage: "", img: "/images/people/wangtengxi.png" }
+    { name: "Tengxi Wang", role: "Computer Vision, Agentic Workflow, Multi-Modal Learning", email: "twang744@connect.hkust-gz.edu.cn", homepage: "https://tengxiwang5.github.io", img: "/images/people/wangtengxi.png" }
   ],
 
   // 4. 硕士生 (Master Students)
